@@ -1,0 +1,10 @@
+^PhysioNIRS\.Rproj$
+^\.Rproj\.user$
+^\.github$
+^\.man_root_bak$
+^data-raw$
+^README\.Rmd$
+^cran-comments\.md$
+^CONTRIBUTING\.md$
+^CODE_OF_CONDUCT\.md$
+^_pkgdown\.yml$

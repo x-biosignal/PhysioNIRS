@@ -1,0 +1,2 @@
+# The extinction table is checked against its exact SHA256 digest.
+inst/extdata/haemoglobin-extinction.csv -text
