@@ -36,7 +36,7 @@ nirsActivationGLM(
 
   A `data.frame` with numeric `onset` and `duration` (seconds) and a
   `condition` column; if `NULL`, the object's events
-  ([PhysioExperiment::getEvents](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/getEvents.html)
+  ([PhysioExperiment::getEvents](https://rdrr.io/pkg/PhysioExperiment/man/getEvents.html)
   `onset`/`duration`/`value`) are used, with `value` as the condition.
 
 - assay_name:

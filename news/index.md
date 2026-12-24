@@ -1,5 +1,12 @@
 # Changelog
 
+## PhysioNIRS 0.6.2
+
+- [`writeSNIRF()`](https://x-biosignal.github.io/PhysioNIRS/reference/writeSNIRF.md)
+  preserves the original stimulus groups and extra columns when events
+  from different groups are interleaved. Editing an event still triggers
+  a warning and rebuilds the stimulus tables.
+
 ## PhysioNIRS 0.6.1
 
 ### Documentation

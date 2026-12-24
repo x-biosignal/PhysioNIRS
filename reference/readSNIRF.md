@@ -25,7 +25,7 @@ readSNIRF(path, nirs_index = 1L, data_index = 1L)
 ## Value
 
 A
-[`PhysioExperiment::PhysioExperiment()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/PhysioExperiment.html)
+[`PhysioExperiment::PhysioExperiment()`](https://rdrr.io/pkg/PhysioExperiment/man/PhysioExperiment.html)
 with a time-by-measurement `raw` assay.
 
 ## Examples

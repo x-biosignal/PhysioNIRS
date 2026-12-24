@@ -1,7 +1,7 @@
 # PhysioNIRS: governed NIRS data and SNIRF input/output
 
 `PhysioNIRS` maps continuous-wave SNIRF data into the
-[`PhysioExperiment::PhysioExperiment()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/PhysioExperiment.html)
+[`PhysioExperiment::PhysioExperiment()`](https://rdrr.io/pkg/PhysioExperiment/man/PhysioExperiment.html)
 contract without changing measurement order, probe geometry, stimulus
 tables, or the exact time base. Governed optical-density, modified
 Beer-Lambert, motion-correction, short-separation nuisance,
